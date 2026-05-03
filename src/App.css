@@ -1,0 +1,248 @@
+/* ---------------- ROOT APP ---------------- */
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 153, 51, 0.08) 0%,
+    #ffffff 50%,
+    rgba(19, 136, 8, 0.08) 100%
+  );
+}
+
+/* Background Pattern */
+.app-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/indian_pattern_bg.png');
+  background-size: 400px;
+  background-repeat: repeat;
+  opacity: 0.08; /* reduced → looks premium */
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Keep content above bg */
+.app-header,
+.main-content,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ---------------- HEADER ---------------- */
+.app-header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logo-title img {
+  height: 45px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+
+/* ---------------- LANGUAGE BUTTON ---------------- */
+.lang-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.lang-btn button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: 0.2s;
+}
+
+.lang-btn button:hover {
+  background: #f5f5f5;
+}
+
+
+/* ---------------- MAIN ---------------- */
+.main-content {
+  flex: 1;
+  padding: 25px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+/* ---------------- GREETING ---------------- */
+.greeting {
+  margin-bottom: 20px;
+}
+
+.greeting h2 {
+  margin-bottom: 5px;
+}
+
+
+/* ---------------- STATUS CARD ---------------- */
+.status-card {
+  border: 1px solid #eee;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+
+/* ---------------- BUTTONS ---------------- */
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.main-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+
+  background: #ff9933;
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.main-btn:hover {
+  background: #e67e00;
+  transform: translateY(-2px);
+}
+
+
+/* ---------------- QUICK BUTTON FIX ---------------- */
+.quick-actions {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.quick-action-btn {
+  flex: 1;
+  min-width: 180px;
+
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+
+  background: white;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.quick-action-btn:hover {
+  border-color: #ff9933;
+  transform: translateY(-3px);
+}
+
+
+/* ---------------- SIDE PANEL ---------------- */
+.side-panel {
+  margin-top: 30px;
+  padding: 20px;
+
+  border-radius: 12px;
+  border: 1px solid #eee;
+
+  background: white;
+}
+
+
+/* ---------------- TOAST ---------------- */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  background: black;
+  color: white;
+
+  padding: 10px 15px;
+  border-radius: 8px;
+
+  font-size: 14px;
+  z-index: 999;
+}
+
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #777;
+}
+
+
+/* ---------------- TRICOLOR TEXT ---------------- */
+.tricolor-text {
+  background: linear-gradient(
+    to right,
+    #FF9933 0%,
+    #66a3f3 50%,
+    #138808 100%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-weight: 800;
+}
+
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+  }
+}
