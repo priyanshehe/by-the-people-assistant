@@ -1,16 +1,56 @@
-# React + Vite
+# By The People Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+By The People Assistant is a simple web application built to make election-related information easier to understand, especially for first-time voters.
 
-Currently, two official plugins are available:
+The idea behind this project is straightforward. A lot of people want to vote but don’t fully understand the process — how to register, where to go, what documents are needed, or even if they are actually ready. Instead of forcing users to search through multiple websites, this app tries to bring everything into one place and guide them step by step.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# What this project does
 
-## React Compiler
+- This application acts as a conversational assistant where users can ask questions about elections in a natural way. Along with that, it provides structured tools that help users prepare for voting instead of just reading information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- The goal is not to overwhelm users, but to make the experience simple and clear.
 
-## Expanding the ESLint configuration
+# Key features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- A chat-based interface where users can ask election-related questions  
+- A voter readiness check that evaluates whether a user is prepared to vote  
+- A first-time voter guide that walks users through the full process  
+- Quick action buttons for common queries like election timeline, registration, and voting steps  
+- Support for both English and Hindi to improve accessibility  
+- Clean and minimal interface with Indian design elements like the Ashoka emblem and traditional background art  
+
+# How it is built
+
+The project is built using React for the frontend, along with JavaScript and CSS for functionality and styling. The structure is kept simple with separate components handling different parts of the application such as chat, UI sections, and logic.
+
+# How to run the project
+
+1. Clone the repository  
+   git clone https://github.com/priyanshehe/by-the-people-assistant.git  
+
+2. Open the project folder  
+   cd by-the-people-assistant  
+
+3. Install dependencies  
+   npm install  
+
+4. Run the development server  
+   npm run dev  
+
+After this, the app will run locally on your system.
+
+# Purpose of the project:
+
+- This project was created as part of Google Prompt Wars Round 2, but the intention goes beyond the competition. It is an attempt to use technology in a practical way to improve civic awareness and reduce confusion around voting.
+
+# Future improvements:
+
+There are several areas where this can be improved further:
+- Integration with real-time election data from official sources  
+- Location-based polling booth information  
+- Support for more regional languages  
+- UI and experience improvements  
+
+Author
+
+Priyanshu Tiwary
